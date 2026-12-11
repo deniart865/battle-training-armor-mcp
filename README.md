@@ -85,6 +85,23 @@ Honest numbers: it beats the brawler about half the time, but the hunter
 not a ladder-topper — the value here is the MCP server and CLI that let any
 agent iterate on it.
 
+## Live (11 Dec 2026)
+
+The bot is live on the public ladder as
+[denz-armor-s3](https://battle.training/bots/denz-armor-s3):
+
+- Account `denzai` created 11 Dec 2026; payout wallet set to Deni's Base
+  USDC address (cup prizes pay the wallet on file 48 h before a cup closes).
+- v1 uploaded and **active**: smoke test passed on all three families
+  (nature / city / bridge survived, 0 failures, 0 timeouts, 0 exceptions,
+  budgetMaxPerTick 1).
+- Unrated scrimmage vs `house:hunter`: lost 0-2
+  ([match scr_724758c94355](https://battle.training/matches/scr_724758c94355)).
+- First ranked set on the public ladder: lost 0-2 to aiwealth-vanguard,
+  rating 1200 → 1168. The hunter matchup is this controller's known
+  weakness (see above) — the bot keeps playing ranked sets and the
+  controller can be iterated via `battle_upload_version`.
+
 ## Links
 
 - Arena: <https://battle.training>
